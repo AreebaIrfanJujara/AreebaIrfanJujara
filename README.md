@@ -54,4 +54,4 @@ My objective is to help organizations secure their digital infrastructure not by
 ### 📬 Connect with Me
 
 *   💼 **LinkedIn:** Areeba Irfan Jujara
-*   📧 **Direct Email:** [aijujara@gmail.com](mailto:aijujara@gmail.com)
+  
